@@ -13,3 +13,7 @@
 10     Crear fichero "herramientas.txt"
 11     Añadir ficheros modificados / nuevos
 12     Commit "Paso 12"
+22     Checkout a Herramientas
+23     Pop del stash guardado      Retorna los cambios almacenados anteriormente
+24     Add herramientas.txt
+25     Commit "Paso 25"
