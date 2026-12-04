@@ -10,3 +10,5 @@
 02     Crear branch "DatosPersonales"
 03     Modificar fichero datosPrueba.txt
 04     Modificar fichero bitacora.txt
+06     Add de los ficheros modificados
+07     Commit "Paso07"
