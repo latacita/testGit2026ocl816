@@ -12,3 +12,27 @@
 04     Modificar fichero bitacora.txt
 06     Add de los ficheros modificados
 07     Commit "Paso07"
+13     Modificar herramientas.txt
+14     Stash de los cambios realizados
+15     Checkout master
+16     Checkout DatosPersonales
+17     Push rama DatosPersonales    De manera inicial, el push no se
+                                    ha podido completar porque no estaba
+                                    establecido el origen remoto de la rama
+                                    por lo que git no sabia donde enviarla
+
+18     set-upstream DatosPersonales Se ha establecido el destino remoto
+19     Push rama DatosPersonales
+
+       Fusion rama DatosPersonales  Esta fusion sería fast forward
+                                    ya que la rama master no ha 
+                                    sufrido ningun commit ni ha
+                                    divergido en el instante actual
+
+       Fusion rama Herramientas     Esta fusion seria recursiva ya que
+                                    al haber fusionado la rama anterior
+                                    a master, si ha divergido y tiene
+                                    commits realizados sobre ella por 
+                                    lo que debe de ser recursiva
+20     add bitacora.txt
+21     Commit "Paso 21"
