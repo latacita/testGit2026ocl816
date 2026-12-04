@@ -6,25 +6,14 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
-<<<<<<< HEAD
-06     Add de los ficheros modificados
-07     Commit "Paso07"
-08     Crear branch "Herramientas"
-09     Checkout a Herramientas
-10     Crear fichero "herramientas.txt"
-11     Añadir ficheros modificados / nuevos
-12     Commit "Paso 12"
-22     Checkout a Herramientas
-23     Pop del stash guardado      Retorna los cambios almacenados anteriormente
-24     Add herramientas.txt
-25     Commit "Paso 25"
-=======
 01     Clonar Repositorio
 02     Crear branch "DatosPersonales"
 03     Modificar fichero datosPrueba.txt
 04     Modificar fichero bitacora.txt
 06     Add de los ficheros modificados
 07     Commit "Paso07"
+11     Añadir ficheros modificados / nuevos
+12     Commit "Paso 12"
 13     Modificar herramientas.txt
 14     Stash de los cambios realizados
 15     Checkout master
@@ -49,4 +38,17 @@
                                     lo que debe de ser recursiva
 20     add bitacora.txt
 21     Commit "Paso 21"
->>>>>>> DatosPersonales
+22     Checkout a Herramientas
+23     Pop del stash guardado      Retorna los cambios almacenados anteriormente
+24     Add herramientas.txt
+25     Commit "Paso 25"
+26     Checkout a master
+27     Merge de Herrameintas a master
+28     Merge de DatosPersonales a master   Aqui ha ocurrido un error de conflictos en la bitacora
+                                           por lo que se han tenido que solucionar los conflictos
+                                           encontrados
+29     Commit "Conflictos arreglados"
+30     Modificar bitacora
+31     Añadir bitacora
+32     Commit "Paso 32"
+
