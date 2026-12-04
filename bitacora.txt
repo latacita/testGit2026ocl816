@@ -6,7 +6,10 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
-01     Clonar Repositorio
-02     Crear branch "DatosPersonales"
-03     Modificar fichero datosPrueba.txt
-04     Modificar fichero bitacora.txt
+06     Add de los ficheros modificados
+07     Commit "Paso07"
+08     Crear branch "Herramientas"
+09     Checkout a Herramientas
+10     Crear fichero "herramientas.txt"
+11     Añadir ficheros modificados / nuevos
+12     Commit "Paso 12"

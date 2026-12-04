@@ -1,0 +1,5 @@
+Herramientas utilizadas:
+Portatil
+Git
+VSCode
+Apuntes
