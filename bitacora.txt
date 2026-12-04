@@ -43,12 +43,27 @@
 24     Add herramientas.txt
 25     Commit "Paso 25"
 26     Checkout a master
-27     Merge de Herrameintas a master
+27     Merge de Herrameintas a master     Para que fuese recursiva se incluye un -no--ff (interprete mal la pregunta
+                                          y pense que habia que forzarla si ocuria la fusion recursiva, por eso lo
+                                          incluyo ahora)
 28     Merge de DatosPersonales a master   Aqui ha ocurrido un error de conflictos en la bitacora
                                            por lo que se han tenido que solucionar los conflictos
-                                           encontrados
+                                           encontrados. (No ha hecho falta forzar la fusion recursiva
+                                           porque ya lo era por defecto)
 29     Commit "Conflictos arreglados"
 30     Modificar bitacora
 31     Añadir bitacora
 32     Commit "Paso 32"
+33     Crear tag "FusionTerminada"
+34     Push master                        Aqui ha ocurrido un error ya que en remoto habian cambios 
+                                          que en local no se tenian
+35     Pull master                        Han habido conflictos al hacer el pull por lo que se han 
+                                          que solucionar
+36     Add de ficheros con conflictos resueltos
+37     Commit "Conflictos resueltos"
+38     Push master
+39     Modificar bitacora.txt
+40     Add bitacora.txt
+41     Commit "Paso 41"
+42     Push master
 
