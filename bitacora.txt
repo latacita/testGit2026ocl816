@@ -1,8 +1,12 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre):  Cuevas López, Oscar                 %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+01     Clonar Repositorio
+02     Crear branch "DatosPersonales"
+03     Modificar fichero datosPrueba.txt
+04     Modificar fichero bitacora.txt
